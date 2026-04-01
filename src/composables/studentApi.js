@@ -2,7 +2,7 @@ import { ref } from 'vue'
 import axios from 'axios'
 
 export default function useStudent() {
-  const url = "http://localhost:3333/students/"
+  const url = import.meta.env.VITE_API_BASE_URL
   const studentData = ref([])
   const error = ref(null)
   const statusCode = ref(null)

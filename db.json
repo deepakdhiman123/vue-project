@@ -39,11 +39,6 @@
       "stuname": "Deepak",
       "email": "11deepakdhiman@gmail.com",
       "id": "-cQ2cKmvnGs"
-    },
-    {
-      "stuname": "Deepak",
-      "email": "11deepakdhiman@gmail.com",
-      "id": "wTrck_nJSWw"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
